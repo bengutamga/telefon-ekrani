@@ -1,5 +1,5 @@
 param(
-    [string]$Version = "1.3.0",
+    [string]$Version = "1.3.1",
     [string]$ScrcpyDir = "E:\deepseek\denememe\tools\scrcpy-win64-v5.0.1",
     [string]$FastbootExe = "C:\adb\platform-tools\fastboot.exe"
 )
@@ -147,7 +147,7 @@ Kurtarma (v1.2.0):
   "Ne oldu?" pil, kablo, acilis nedenleri ve sunucu gunlugunu gosterir.
   Telefon "yanit vermiyor" derse guc tusuna 15 sn basili tutun.
 
-Github: https://github.com/avsessisozx
+Github: https://github.com/bengutamga
 "@
 [System.IO.File]::WriteAllText((Join-Path $dist "OKUBENI.txt"), $okube, (New-Object System.Text.UTF8Encoding($false)))
 

@@ -52,7 +52,7 @@ adb reboot
 ```
 
 If `adb devices` shows `recovery`, you are in the right place. If `/data` is encrypted, decrypt it in recovery first.
-If your ROM turns USB debugging off at every boot, see [ekransiz-android-scrcpy](https://github.com/avsessisozx/ekransiz-android-scrcpy).
+If your ROM turns USB debugging off at every boot, see [ekransiz-android-scrcpy](https://github.com/bengutamga/ekransiz-android-scrcpy).
 
 ### "Phone not connected"
 - Use a **data** cable (charge-only cables are invisible), plug directly into the motherboard, no hub.

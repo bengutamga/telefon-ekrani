@@ -11,7 +11,7 @@ Telefonun görüntüsünü [scrcpy](https://github.com/Genymobile/scrcpy) ile ak
 
 - Telefonu USB'den ya da **kablosuz** (Wi-Fi ADB, port 5555) bulur ve ekranı ayrı bir pencerede açar.
 - Tek tıkla açar/kapatır; telefon bağlanınca **otomatik** başlatır.
-- **Kablosuz:** son kullanılan IP'yi hatırlar; açılışta ve bağlantı koparsa o IP'ye kendisi bağlanır. Telefon her açılışta 5555'te dinliyorsa (ör. [Redmi Sunucu](https://github.com/avsessisozx/redmi-sunucu) modülü) kablo hiç gerekmez.
+- **Kablosuz:** son kullanılan IP'yi hatırlar; açılışta ve bağlantı koparsa o IP'ye kendisi bağlanır. Telefon her açılışta 5555'te dinliyorsa (ör. [Redmi Sunucu](https://github.com/bengutamga/redmi-sunucu) modülü) kablo hiç gerekmez.
 - **Tek adb kuralı:** yalnızca paketin içindeki `tools\adb.exe` kullanılır. Açılışta çalışan bütün adb sunucuları kapatılır, sunucu bu sürümle yeniden başlatılır. Böylece bilgisayardaki farklı adb sürümlerinin birbirini devre dışı bırakması engellenir.
 - **Anahtar kontrolü:** bilgisayarın ADB anahtarının parmak izini gösterir. Telefon bu anahtarı tanımıyorsa net bir **"Anahtar uyuşmuyor"** uyarısı verir ve ne yapılacağını söyler.
 - **Durum uyarısı (v1.2.0):** telefon recovery'ye, bootloader'a (fastboot) ya da sideload'a düşerse kart kırmızı olur, pencere öne gelir ve ses çalar. Telefon 30 sn bulunamazsa "USB kablosunu tak", 90 sn "offline" kalırsa (donmuş) "güç tuşuna 15 sn bas" der.

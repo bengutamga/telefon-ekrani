@@ -858,7 +858,7 @@ fi
             tmr.Tick += new EventHandler(delegate { RefreshState(); });
         }
 
-        public const string Version = "1.3.0";
+        public const string Version = "1.3.1";
 
         private Button SmallButton(string text, int x, int y, int w)
         {
